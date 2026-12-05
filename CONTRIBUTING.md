@@ -78,6 +78,12 @@ If you discover an error or have an idea for improvement, open a GitHub issue.
 
 Explain the problem or suggestion clearly. Include steps to reproduce bugs, the expected behavior, and what happened instead. Do not post private information or secrets in an issue.
 
+## Creating a New Agent Example
+
+Use the [agent example starter template](examples/templates/agent_template.py) and follow the [Creating an Agent Example guide](docs/creating-an-agent-example.md) when adding a new Python example.
+
+New examples should explain their requirements, include tests for important behavior, avoid executing arbitrary user input, and clearly document any external services they use.
+
 ## Pull Requests
 
 When submitting a pull request:
