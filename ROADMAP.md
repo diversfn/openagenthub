@@ -17,6 +17,7 @@ Our goal is to build an accessible, practical educational resource for people in
 - [x] Add a pull request template with a contributor testing checklist.
 - [x] Set up automated Python syntax checks.
 - [x] Run automated syntax checks and tests across Python 3.11 through 3.14.
+- [x] Check README local file links as part of the automated test suite.
 
 ## Phase 2: Educational Resources
 
