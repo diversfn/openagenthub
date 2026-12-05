@@ -42,7 +42,7 @@ Our goal is to build an accessible, practical educational resource for people in
 - [x] Publish contribution guidelines.
 - [ ] Encourage meaningful external contributions.
 - [ ] Review and improve community-submitted guides.
-- [ ] Create beginner-friendly contribution issues.
+- [x] Create beginner-friendly contribution issues.
 - [ ] Incorporate feedback from developers.
 - [ ] Improve documentation based on real usage.
 
