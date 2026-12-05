@@ -11,10 +11,16 @@ def count_words(text: str) -> str:
     return str(len(text.split()))
 
 
+def count_characters(text: str) -> str:
+    """Return the number of characters in the supplied text."""
+    return str(len(text))
+
+
 # Register only tools that this example is allowed to run.
 # A tool receives text and returns a text result.
 TOOLS = {
     "count_words": count_words,
+    "count_characters": count_characters,
 }
 
 
@@ -50,6 +56,7 @@ def main() -> None:
     """Run a small interactive demo."""
     print("OpenAgentHub agent template")
     print("Try: count_words: AI agents can use tools")
+    print("Or: count_characters: hello")
     print("Type 'exit' to quit.")
 
     while True:
