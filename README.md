@@ -12,6 +12,7 @@ The goal is to provide simple explanations, practical Python examples, and guide
 - Python examples of AI assistants and tool-using agents
 - Guides for running local AI models with Ollama
 - Beginner examples of connecting Python applications to APIs
+- A local AI research assistant that retrieves public information and summarizes it
 
 ## Documentation
 
@@ -25,6 +26,7 @@ Explore the guides:
 - [What Is Retrieval-Augmented Generation (RAG)?](docs/what-is-retrieval-augmented-generation.md)
 - [AI Agent vs. Chatbot](docs/ai-agent-vs-chatbot.md)
 - [Python API Integration: First Steps](docs/python-api-integration.md)
+- [Running the Research Assistant](docs/running-the-research-assistant.md)
 - [Running Your First Agent](docs/running-your-first-agent.md)
 - [Running the Ollama AI Assistant](docs/running-the-ollama-agent.md)
 - [Running the AI Task Planner](docs/running-the-task-planner.md)
@@ -35,6 +37,7 @@ Explore the guides:
 - [Ollama-Powered Tool-Using AI Agent](examples/ollama_agent.py)
 - [Ollama-Powered Task Planner](examples/task_planner.py)
 - [Python API Integration Example](examples/api_integration.py)
+- [Ollama-Powered Research Assistant](examples/research_assistant.py)
 
 ## Contributing
 
