@@ -1,6 +1,6 @@
 # OpenAgentHub Roadmap
 
-This roadmap outlines the planned development of OpenAgentHub.
+This roadmap outlines the development plans for OpenAgentHub.
 
 Our goal is to build an accessible, practical educational resource for people interested in AI agents and open-source AI development.
 
@@ -12,10 +12,14 @@ Our goal is to build an accessible, practical educational resource for people in
 - [x] Add a basic Python agent demonstration.
 - [x] Document how to run the example.
 - [x] Publish contribution guidelines.
+- [x] Add bug report and feature request templates.
+- [x] Set up automated Python syntax checks.
 
 ## Phase 2: Educational Resources
 
-- [ ] Explain large language models (LLMs).
+- [x] Explain large language models (LLMs).
+- [x] Explain retrieval-augmented generation (RAG).
+- [x] Compare AI agents and chatbots.
 - [ ] Introduce AI agent architectures.
 - [ ] Explain tool calling and function execution.
 - [ ] Create a guide to agent memory.
@@ -23,6 +27,7 @@ Our goal is to build an accessible, practical educational resource for people in
 
 ## Phase 3: Practical Development
 
+- [x] Create a basic Python agent demonstration.
 - [ ] Build an LLM-powered agent example.
 - [ ] Introduce API integrations.
 - [ ] Explore local AI models with Ollama.
@@ -31,7 +36,8 @@ Our goal is to build an accessible, practical educational resource for people in
 
 ## Phase 4: Community Growth
 
-- [ ] Encourage external contributions.
+- [x] Publish contribution guidelines.
+- [ ] Encourage meaningful external contributions.
 - [ ] Review and improve community-submitted guides.
 - [ ] Create beginner-friendly contribution issues.
 - [ ] Incorporate feedback from developers.
