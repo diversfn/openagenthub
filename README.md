@@ -9,7 +9,7 @@ The goal is to provide simple explanations, practical Python examples, and guide
 - Beginner-friendly AI and machine learning guides
 - Explanations of large language models (LLMs)
 - Introduction to retrieval-augmented generation (RAG)
-- Python examples of AI assistants and agents
+- Python examples of AI assistants and tool-using agents
 - Guides for running local AI models with Ollama
 
 ## Documentation
@@ -27,7 +27,7 @@ Explore the guides:
 ## Examples
 
 - [Simple Python Agent](examples/simple-agent.py)
-- [Ollama-Powered AI Assistant](examples/ollama_agent.py)
+- [Ollama-Powered Tool-Using AI Agent](examples/ollama_agent.py)
 
 ## Contributing
 
