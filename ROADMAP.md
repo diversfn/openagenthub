@@ -14,6 +14,7 @@ Our goal is to build an accessible, practical educational resource for people in
 - [x] Publish contribution guidelines.
 - [x] Publish a community code of conduct and security reporting policy.
 - [x] Add bug report and feature request templates.
+- [x] Add a pull request template with a contributor testing checklist.
 - [x] Set up automated Python syntax checks.
 
 ## Phase 2: Educational Resources
