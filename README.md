@@ -46,6 +46,7 @@ Explore the guides:
 
 - [What Are AI Agents?](docs/what-are-ai-agents.md)
 - [Build Your First AI Agent with Python](docs/build-your-first-agent.md)
+- [Creating an Agent Example](docs/creating-an-agent-example.md)
 - [Understanding AI Agent Architectures](docs/agent-architectures.md)
 - [Understanding AI Agent Memory](docs/agent-memory.md)
 - [AI Agent Planning and Reasoning](docs/agent-planning-and-reasoning.md)
@@ -65,6 +66,7 @@ Explore the guides:
 - [Ollama-Powered Task Planner](examples/task_planner.py)
 - [Python API Integration Example](examples/api_integration.py)
 - [Ollama-Powered Research Assistant](examples/research_assistant.py)
+- [Reusable Beginner Agent Template](examples/templates/agent_template.py)
 
 ## Tests
 
