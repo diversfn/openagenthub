@@ -12,6 +12,7 @@ Our goal is to build an accessible, practical educational resource for people in
 - [x] Add a basic Python agent demonstration.
 - [x] Document how to run the example.
 - [x] Publish contribution guidelines.
+- [x] Publish a community code of conduct and security reporting policy.
 - [x] Add bug report and feature request templates.
 - [x] Set up automated Python syntax checks.
 
