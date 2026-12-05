@@ -30,6 +30,7 @@ Our goal is to build an accessible, practical educational resource for people in
 ## Phase 3: Practical Development
 
 - [x] Create a basic Python agent demonstration.
+- [x] Publish a step-by-step tutorial for building a first Python agent.
 - [x] Build an LLM-powered agent example.
 - [x] Add a beginner Python API integration example.
 - [x] Explore local AI models with Ollama.
