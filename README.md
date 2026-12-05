@@ -25,11 +25,13 @@ Explore the guides:
 - [AI Agent vs. Chatbot](docs/ai-agent-vs-chatbot.md)
 - [Running Your First Agent](docs/running-your-first-agent.md)
 - [Running the Ollama AI Assistant](docs/running-the-ollama-agent.md)
+- [Running the AI Task Planner](docs/running-the-task-planner.md)
 
 ## Examples
 
 - [Simple Python Agent](examples/simple-agent.py)
 - [Ollama-Powered Tool-Using AI Agent](examples/ollama_agent.py)
+- [Ollama-Powered Task Planner](examples/task_planner.py)
 
 ## Contributing
 
