@@ -87,6 +87,8 @@ New examples should explain their requirements, include tests for important beha
 
 ## Pull Requests
 
+GitHub automatically includes a [pull request template](.github/PULL_REQUEST_TEMPLATE.md) when you open a new pull request. Use it to summarize your change, link an issue, and report the checks you actually ran.
+
 When submitting a pull request:
 
 - Describe what you changed and why.
