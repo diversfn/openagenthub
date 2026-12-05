@@ -45,6 +45,7 @@ See the [Project Demo](docs/project-demo.md) for a walkthrough of all examples, 
 Explore the guides:
 
 - [What Are AI Agents?](docs/what-are-ai-agents.md)
+- [Build Your First AI Agent with Python](docs/build-your-first-agent.md)
 - [Understanding AI Agent Architectures](docs/agent-architectures.md)
 - [Understanding AI Agent Memory](docs/agent-memory.md)
 - [AI Agent Planning and Reasoning](docs/agent-planning-and-reasoning.md)
