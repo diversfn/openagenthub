@@ -20,7 +20,7 @@ Our goal is to build an accessible, practical educational resource for people in
 - [x] Explain large language models (LLMs).
 - [x] Explain retrieval-augmented generation (RAG).
 - [x] Compare AI agents and chatbots.
-- [ ] Introduce AI agent architectures.
+- [x] Introduce AI agent architectures.
 - [ ] Explain tool calling and function execution.
 - [ ] Create a guide to agent memory.
 - [ ] Explore planning and reasoning techniques.
