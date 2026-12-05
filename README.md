@@ -65,3 +65,18 @@ This project is licensed under the MIT License.
 ---
 
 **Maintained by [@diversfn](https://github.com/diversfn)**
+## Documentation
+
+Explore our beginner-friendly guides:
+
+- [What Are AI Agents?](docs/what-are-ai-agents.md)
+- [How Large Language Models Work](docs/how-large-language-models-work.md)
+- [What Is Retrieval-Augmented Generation (RAG)?](docs/what-is-retrieval-augmented-generation.md)
+- [AI Agent vs. Chatbot](docs/ai-agent-vs-chatbot.md)
+- [Running Your First Agent](docs/running-your-first-agent.md)
+
+## Project Goals
+
+OpenAgentHub aims to make AI development easier to understand through practical examples, beginner-friendly explanations, and open-source resources.
+
+Contributions, suggestions, and improvements are welcome!
