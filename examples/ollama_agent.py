@@ -52,9 +52,19 @@ def main():
     while True:
         user_input = input("You: ").strip()
 
-        if user_input.lower() == "exit":
-            print("Goodbye!")
-            break
+       if user_input.lower() == "exit":
+    print("Goodbye!")
+    break
+
+if user_input.lower() == "clear":
+    messages = [
+        {
+            "role": "system",
+            "content": "You are a helpful AI assistant. Give clear and useful answers."
+        }
+    ]
+    print("Conversation history cleared.\n")
+    continue
 
         if not user_input:
             continue
