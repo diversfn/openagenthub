@@ -27,6 +27,7 @@ A few current opportunities are:
 - [Handle malformed responses in the research assistant](https://github.com/diversfn/openagenthub/issues/2)
 - [Add offline tests for research assistant request errors](https://github.com/diversfn/openagenthub/issues/3)
 - [Write a beginner guide to running and adding tests](https://github.com/diversfn/openagenthub/issues/4)
+- [Add a second beginner tool to the reusable agent template](https://github.com/diversfn/openagenthub/issues/5)
 
 Before starting work, read the issue and check that it is still open. Leave a comment describing what you plan to do so other contributors know the issue is being worked on. For larger changes, ask a question in the issue before spending time on an implementation.
 
