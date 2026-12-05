@@ -1,5 +1,9 @@
 # OpenAgentHub
 
+[![Python Code Check](https://github.com/diversfn/openagenthub/actions/workflows/python-check.yml/badge.svg)](https://github.com/diversfn/openagenthub/actions/workflows/python-check.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
+
 OpenAgentHub is an open-source project focused on helping beginners understand AI agents and practical AI development.
 
 The goal is to provide simple explanations, practical Python examples, and guides for people getting started with artificial intelligence.
@@ -79,6 +83,8 @@ python -m unittest discover -s tests -v
 The tests validate selected code behavior without requiring live API calls or a running local model.
 
 GitHub Actions also checks Python syntax and runs the test suite on Python 3.11, 3.12, 3.13, and 3.14.
+
+The test suite also checks that local file links in this README point to existing project files.
 
 ## Community Standards
 
