@@ -129,3 +129,28 @@ exit
 ```
 
 **Note:** Conversation history is kept during the current session. It is not permanently saved after the program closes.
+
+## Common Problems
+
+### Ollama is not running
+
+Make sure the Ollama application is open before starting the assistant.
+
+### Model not found
+
+Run this command to download the required model:
+
+```bash
+ollama pull qwen2.5-coder:7b
+```
+
+### Could not connect to Ollama
+
+Make sure Ollama is running and available at:
+
+`http://localhost:11434`
+
+### The assistant responds slowly
+
+Larger AI models require more computer resources. Response speed depends on your hardware and available memory.
+
