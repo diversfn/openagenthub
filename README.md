@@ -18,6 +18,7 @@ Explore the guides:
 
 - [What Are AI Agents?](docs/what-are-ai-agents.md)
 - [Understanding AI Agent Architectures](docs/agent-architectures.md)
+- [Understanding AI Agent Memory](docs/agent-memory.md)
 - [How Large Language Models Work](docs/how-large-language-models-work.md)
 - [What Is Retrieval-Augmented Generation (RAG)?](docs/what-is-retrieval-augmented-generation.md)
 - [AI Agent vs. Chatbot](docs/ai-agent-vs-chatbot.md)
