@@ -23,7 +23,7 @@ Our goal is to build an accessible, practical educational resource for people in
 - [x] Introduce AI agent architectures.
 - [x] Explain tool calling and function execution.
 - [x] Create a guide to agent memory.
-- [ ] Explore planning and reasoning techniques.
+- [x] Explore planning and reasoning techniques.
 
 ## Phase 3: Practical Development
 
