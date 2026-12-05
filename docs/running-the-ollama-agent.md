@@ -1,10 +1,10 @@
-# Running the OpenAgentHub Ollama Agent
+# Running the OpenAgentHub Tool-Using Ollama Agent
 
 ## Introduction
 
-This guide explains how to run the local AI assistant included in OpenAgentHub.
+This guide explains how to run the tool-using AI assistant included in OpenAgentHub.
 
-The example uses Ollama to connect a Python application to a locally running language model.
+The example uses Ollama to connect a Python application to a local language model. The model can request a calculator tool, the Python application runs the calculation, and the result is sent back to the model.
 
 ## 1. Install Ollama
 
@@ -14,15 +14,15 @@ https://ollama.com/download
 
 Ollama allows you to run supported AI models locally on your computer.
 
-## 2. Download the AI Model
+## 2. Download the Model
 
-Open your terminal or Command Prompt and run:
+Open Command Prompt or a terminal and run:
 
 ```bash
-ollama pull qwen2.5-coder:7b
+ollama pull qwen2.5:7b
 ```
 
-This downloads the model used by the example.
+This example uses `qwen2.5:7b` because the tool-calling behavior of `qwen2.5-coder:7b` may be unreliable in some Ollama setups.
 
 The download may take some time depending on your internet connection.
 
@@ -30,13 +30,13 @@ The download may take some time depending on your internet connection.
 
 Ollama normally runs in the background after installation.
 
-You can check whether the model is available by running:
+Check that the model is available:
 
 ```bash
 ollama list
 ```
 
-You should see `qwen2.5-coder:7b` in the list.
+You should see `qwen2.5:7b` in the list.
 
 ## 4. Download OpenAgentHub
 
@@ -68,28 +68,67 @@ The assistant should start and display:
 
 ```text
 OpenAgentHub Local AI Assistant
+You can ask it to calculate expressions.
 Type 'exit' to quit or 'clear' to reset the conversation.
 ```
 
-You can now enter messages and receive responses from your local model.
+## 6. Try the Calculator Tool
 
-## 6. Troubleshooting
+Ask the assistant to calculate something, for example:
+
+```text
+You: What is 125 multiplied by 8?
+```
+
+When the model requests the calculator, the Python application runs the calculation and sends the result back to the model.
+
+The calculator supports basic arithmetic, including addition, subtraction, multiplication, division, powers, and parentheses. It does not run arbitrary Python code.
+
+Tool calling depends on the model and its chat template. If the model answers a calculation without requesting the tool, it may not have made a tool call.
+
+## 7. Conversation Commands
+
+To reset the conversation, type:
+
+```text
+clear
+```
+
+The assistant clears the current conversation history without restarting the program.
+
+To exit, type:
+
+```text
+exit
+```
+
+Conversation history is kept during the current session. It is not permanently saved after the program closes.
+
+## Troubleshooting
 
 ### Ollama connection error
 
-Make sure Ollama is installed and running.
-
-You can also check whether the local Ollama API is available at:
+Make sure Ollama is installed and running. Its local API normally uses:
 
 `http://localhost:11434`
 
 ### Model not found
 
-Make sure you downloaded the correct model:
+Run:
 
 ```bash
-ollama pull qwen2.5-coder:7b
+ollama pull qwen2.5:7b
 ```
+
+### The assistant does not use the calculator
+
+Check that you are running the expected model:
+
+```bash
+ollama list
+```
+
+The model must support tool calling. Some model versions may respond to a math question without returning a structured tool call.
 
 ### Python command not recognized
 
@@ -101,63 +140,4 @@ Local model performance depends on your computer's hardware, available memory, a
 
 ## Conclusion
 
-You have now learned how to connect a Python application to a locally running language model using Ollama.
-
-This example provides a starting point for exploring local AI development and more advanced agent functionality.
-
-## Testing the Assistant
-
-After starting the assistant, try asking it a question:
-
-```text
-You: Hi
-```
-
-You can also test whether it remembers earlier messages during the same session:
-
-```text
-You: My favorite color is blue.
-You: What is my favorite color?
-```
-
-The assistant should use the conversation history to answer the second question.
-
-To reset the conversation, type:
-
-```text
-clear
-```
-
-The assistant will clear the current conversation history and start fresh without restarting the program.
-
-To exit the assistant, type:
-
-```text
-exit
-```
-
-**Note:** Conversation history is kept during the current session. It is not permanently saved after the program closes.
-
-## Common Problems
-
-### Ollama is not running
-
-Make sure the Ollama application is open before starting the assistant.
-
-### Model not found
-
-Run this command to download the required model:
-
-```bash
-ollama pull qwen2.5-coder:7b
-```
-
-### Could not connect to Ollama
-
-Make sure Ollama is running and available at:
-
-`http://localhost:11434`
-
-### The assistant responds slowly
-
-Larger AI models require more computer resources. Response speed depends on your hardware and available memory.
+This example demonstrates a basic tool-calling workflow: the model requests a tool, the application executes it, and the result is returned to the model. It is a starting point for learning how AI agents can interact with tools.
