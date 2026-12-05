@@ -32,7 +32,7 @@ Our goal is to build an accessible, practical educational resource for people in
 - [ ] Introduce API integrations.
 - [x] Explore local AI models with Ollama.
 - [x] Create a basic tool-using agent workflow.
-- [ ] Add testing and troubleshooting guides.
+- [x] Add automated tests and troubleshooting guidance.
 
 ## Phase 4: Community Growth
 
