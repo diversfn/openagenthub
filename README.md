@@ -77,7 +77,9 @@ The tests validate selected code behavior without requiring live API calls or a 
 
 ## Contributing
 
-Contributions are welcome! If you find an issue, have an idea, or want to improve the documentation, please read our [Contributing Guidelines](CONTRIBUTING.md).
+Contributions are welcome! Start with our [Contributing Guidelines](CONTRIBUTING.md) or choose an open [good first issue](https://github.com/diversfn/openagenthub/labels/good%20first%20issue).
+
+Current newcomer-friendly tasks include [issue #2](https://github.com/diversfn/openagenthub/issues/2), [issue #3](https://github.com/diversfn/openagenthub/issues/3), and [issue #4](https://github.com/diversfn/openagenthub/issues/4).
 
 ## Project Roadmap
 
