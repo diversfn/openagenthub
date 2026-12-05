@@ -24,16 +24,17 @@ Our goal is to build an accessible, practical educational resource for people in
 - [x] Explain tool calling and function execution.
 - [x] Create a guide to agent memory.
 - [x] Explore planning and reasoning techniques.
+- [x] Introduce HTTP APIs and Python integration.
 
 ## Phase 3: Practical Development
 
 - [x] Create a basic Python agent demonstration.
 - [x] Build an LLM-powered agent example.
-- [ ] Introduce API integrations.
+- [x] Add a beginner Python API integration example.
 - [x] Explore local AI models with Ollama.
 - [x] Create a basic tool-using agent workflow.
 - [x] Add a local AI task-planning example and usage guide.
-- [x] Add automated tests for calculator and task-planner validation.
+- [x] Add automated tests for calculator, task-planner, and API response validation.
 
 ## Phase 4: Community Growth
 
