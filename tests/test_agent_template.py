@@ -7,7 +7,7 @@ class AgentTemplateTests(unittest.TestCase):
     def test_runs_registered_word_count_tool(self):
         self.assertEqual(
             run_agent("count_words: AI agents can use tools"),
-            "count_words result: 6",
+            "count_words result: 5",
         )
 
     def test_trims_tool_name_and_input(self):
