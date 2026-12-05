@@ -21,17 +21,17 @@ Our goal is to build an accessible, practical educational resource for people in
 - [x] Explain retrieval-augmented generation (RAG).
 - [x] Compare AI agents and chatbots.
 - [x] Introduce AI agent architectures.
-- [ ] Explain tool calling and function execution.
+- [x] Explain tool calling and function execution.
 - [ ] Create a guide to agent memory.
 - [ ] Explore planning and reasoning techniques.
 
 ## Phase 3: Practical Development
 
 - [x] Create a basic Python agent demonstration.
-- [ ] Build an LLM-powered agent example.
+- [x] Build an LLM-powered agent example.
 - [ ] Introduce API integrations.
-- [ ] Explore local AI models with Ollama.
-- [ ] Create an agent workflow demonstration.
+- [x] Explore local AI models with Ollama.
+- [x] Create a basic tool-using agent workflow.
 - [ ] Add testing and troubleshooting guides.
 
 ## Phase 4: Community Growth
