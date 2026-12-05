@@ -54,6 +54,18 @@ class ResearchAssistantParsingTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             parse_search_results({"unexpected": []})
 
+    def test_rejects_invalid_nested_search_query(self):
+        for query in (None, [], "not an object"):
+            with self.subTest(query=query):
+                with self.assertRaises(ValueError):
+                    parse_search_results({"query": query})
+
+    def test_rejects_invalid_nested_search_results(self):
+        for search in (None, {}, "not a list"):
+            with self.subTest(search=search):
+                with self.assertRaises(ValueError):
+                    parse_search_results({"query": {"search": search}})
+
     def test_matches_page_extracts_to_search_results(self):
         search_results = [
             {"title": "First page", "pageid": 1},
@@ -82,6 +94,20 @@ class ResearchAssistantParsingTests(unittest.TestCase):
     def test_rejects_invalid_page_response(self):
         with self.assertRaises(ValueError):
             parse_page_summaries({}, [{"title": "Page", "pageid": 1}])
+
+    def test_rejects_invalid_nested_page_query(self):
+        search_results = [{"title": "Page", "pageid": 1}]
+        for query in (None, [], "not an object"):
+            with self.subTest(query=query):
+                with self.assertRaises(ValueError):
+                    parse_page_summaries({"query": query}, search_results)
+
+    def test_rejects_invalid_nested_pages(self):
+        search_results = [{"title": "Page", "pageid": 1}]
+        for pages in (None, [], "not an object"):
+            with self.subTest(pages=pages):
+                with self.assertRaises(ValueError):
+                    parse_page_summaries({"query": {"pages": pages}}, search_results)
 
 
 if __name__ == "__main__":
