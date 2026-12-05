@@ -41,7 +41,7 @@ count_words: AI agents can use tools
 The example should return:
 
 ```text
-count_words result: 6
+count_words result: 5
 ```
 
 Type `exit` to close the program.
