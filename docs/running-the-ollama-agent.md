@@ -104,3 +104,28 @@ Local model performance depends on your computer's hardware, available memory, a
 You have now learned how to connect a Python application to a locally running language model using Ollama.
 
 This example provides a starting point for exploring local AI development and more advanced agent functionality.
+
+## Testing the Assistant
+
+After starting the assistant, try asking it a question:
+
+```text
+You: Hi
+```
+
+You can also test whether it remembers earlier messages during the same session:
+
+```text
+You: My favorite color is blue.
+You: What is my favorite color?
+```
+
+The assistant should use the conversation history to answer the second question.
+
+To exit the assistant, type:
+
+```text
+exit
+```
+
+**Note:** Conversation history is kept during the current session. It is not permanently saved after the program closes.
