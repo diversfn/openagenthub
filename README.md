@@ -75,6 +75,11 @@ python -m unittest discover -s tests -v
 
 The tests validate selected code behavior without requiring live API calls or a running local model.
 
+## Community Standards
+
+- [Code of Conduct](CODE_OF_CONDUCT.md)
+- [Security Policy](SECURITY.md)
+
 ## Contributing
 
 Contributions are welcome! Start with our [Contributing Guidelines](CONTRIBUTING.md) or choose an open [good first issue](https://github.com/diversfn/openagenthub/labels/good%20first%20issue).
