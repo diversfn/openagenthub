@@ -14,6 +14,32 @@ The goal is to provide simple explanations, practical Python examples, and guide
 - Beginner examples of connecting Python applications to APIs
 - A local AI research assistant that retrieves public information and summarizes it
 
+## Quick Start
+
+Clone the repository:
+
+```bash
+git clone https://github.com/diversfn/openagenthub.git
+cd openagenthub
+```
+
+Run the basic Python example (Python required):
+
+```bash
+python examples/simple-agent.py
+```
+
+To try the local AI examples, install [Ollama](https://ollama.com/download), download the model, and run an example:
+
+```bash
+ollama pull qwen2.5:7b
+python examples/ollama_agent.py
+```
+
+The task planner and research assistant use the same local model. The research assistant also needs an internet connection to access Wikipedia.
+
+See the [Project Demo](docs/project-demo.md) for a walkthrough of all examples, requirements, and sample output.
+
 ## Documentation
 
 Explore the guides:
@@ -39,6 +65,16 @@ Explore the guides:
 - [Python API Integration Example](examples/api_integration.py)
 - [Ollama-Powered Research Assistant](examples/research_assistant.py)
 
+## Tests
+
+Run the automated test suite from the repository root:
+
+```bash
+python -m unittest discover -s tests -v
+```
+
+The tests validate selected code behavior without requiring live API calls or a running local model.
+
 ## Contributing
 
 Contributions are welcome! If you find an issue, have an idea, or want to improve the documentation, please read our [Contributing Guidelines](CONTRIBUTING.md).
@@ -49,6 +85,6 @@ See [ROADMAP.md](ROADMAP.md) for planned features and project progress.
 
 ## Project Goals
 
-OpenAgentHub aims to make AI development easier to understand through practical examples, beginner-friendly explanations, and open-source resources.
+OpenAgentHub aims to make AI development easier to understand through practical examples, beginner-friendly resources, and open-source collaboration.
 
 **Project status:** Early development.
