@@ -68,7 +68,7 @@ The assistant should start and display:
 
 ```text
 OpenAgentHub Local AI Assistant
-Type 'exit' to quit.
+Type 'exit' to quit or 'clear' to reset the conversation.
 ```
 
 You can now enter messages and receive responses from your local model.
@@ -122,6 +122,14 @@ You: What is my favorite color?
 
 The assistant should use the conversation history to answer the second question.
 
+To reset the conversation, type:
+
+```text
+clear
+```
+
+The assistant will clear the current conversation history and start fresh without restarting the program.
+
 To exit the assistant, type:
 
 ```text
@@ -153,4 +161,3 @@ Make sure Ollama is running and available at:
 ### The assistant responds slowly
 
 Larger AI models require more computer resources. Response speed depends on your hardware and available memory.
-
