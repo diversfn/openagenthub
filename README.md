@@ -78,6 +78,8 @@ python -m unittest discover -s tests -v
 
 The tests validate selected code behavior without requiring live API calls or a running local model.
 
+GitHub Actions also checks Python syntax and runs the test suite on Python 3.11, 3.12, 3.13, and 3.14.
+
 ## Community Standards
 
 - [Code of Conduct](CODE_OF_CONDUCT.md)
