@@ -22,7 +22,7 @@ Keep the original template unchanged so future contributors have a clean startin
 
 The template has three important parts:
 
-- **Tool function:** `count_words()` performs one small task.
+- **Tool functions:** `count_words()` counts words and `count_characters()` counts characters.
 - **Tool registry:** `TOOLS` lists the functions the agent is allowed to select.
 - **Agent function:** `run_agent()` reads a command, finds the matching registered tool, and returns its result.
 
@@ -44,6 +44,18 @@ The example should return:
 count_words result: 5
 ```
 
+You can also enter:
+
+```text
+count_characters: hello
+```
+
+The example should return:
+
+```text
+count_characters result: 5
+```
+
 Type `exit` to close the program.
 
 ## 3. Add a Tool
@@ -52,6 +64,7 @@ Create a small function that accepts text and returns a result. For example, thi
 
 ```python
 def count_characters(text: str) -> str:
+    """Return the number of characters in the supplied text."""
     return str(len(text))
 ```
 
@@ -66,7 +79,7 @@ TOOLS = {
 
 You can now enter `count_characters: hello` when the program runs.
 
-Use descriptive tool names and keep each tool focused on one task.
+Use descriptive tool names and keep each tool focused on one task. The template's command interface requires non-empty input; the function itself returns `"0"` for an empty string.
 
 ## 4. Add Tests
 
@@ -75,6 +88,7 @@ Add tests for the normal result and important edge cases. At minimum, check:
 - A valid tool command.
 - An unknown tool name.
 - Missing or blank input.
+- Empty text behavior for tools that support it.
 - Any invalid input your new tool can receive.
 
 OpenAgentHub uses Python's built-in `unittest` framework. Run the complete test suite from the repository root:
