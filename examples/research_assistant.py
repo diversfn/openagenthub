@@ -43,8 +43,11 @@ def parse_search_results(data, limit=3):
     if not isinstance(data, dict):
         raise ValueError("The search response must be a JSON object.")
 
-    results = data.get("query", {}).get("search")
+    query = data.get("query")
+    if not isinstance(query, dict):
+        raise ValueError("The search response must contain a query object.")
 
+    results = query.get("search")
     if not isinstance(results, list):
         raise ValueError("The search response did not contain results.")
 
@@ -82,7 +85,11 @@ def parse_page_summaries(data, search_results):
     if not isinstance(data, dict):
         raise ValueError("The page response must be a JSON object.")
 
-    pages = data.get("query", {}).get("pages")
+    query = data.get("query")
+    if not isinstance(query, dict):
+        raise ValueError("The page response must contain a query object.")
+
+    pages = query.get("pages")
     if not isinstance(pages, dict):
         raise ValueError("The page response did not contain page data.")
 
