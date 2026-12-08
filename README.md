@@ -93,9 +93,7 @@ The test suite also checks that local file links in this README point to existin
 
 ## Contributing
 
-Contributions are welcome! Start with our [Contributing Guidelines](CONTRIBUTING.md) or choose an open [good first issue](https://github.com/diversfn/openagenthub/labels/good%20first%20issue).
-
-Current newcomer-friendly tasks include [issue #2](https://github.com/diversfn/openagenthub/issues/2), [issue #3](https://github.com/diversfn/openagenthub/issues/3), [issue #4](https://github.com/diversfn/openagenthub/issues/4), and [issue #5](https://github.com/diversfn/openagenthub/issues/5).
+Contributions are welcome! Start with our [Contributing Guidelines](CONTRIBUTING.md) or browse currently open [good first issues](https://github.com/diversfn/openagenthub/labels/good%20first%20issue).
 
 ## Project Roadmap
 
