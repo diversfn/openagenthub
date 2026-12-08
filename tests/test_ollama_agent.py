@@ -75,9 +75,10 @@ class AssistantToolLoopTests(unittest.TestCase):
             self.assertEqual(get_assistant_response(messages), "42")
 
         self.assertEqual(chat.call_count, 2)
-        self.assertEqual(messages[-1]["role"], "tool")
-        self.assertEqual(messages[-1]["tool_name"], "calculate")
-        self.assertEqual(messages[-1]["content"], "42")
+        self.assertEqual(messages[-2]["role"], "tool")
+        self.assertEqual(messages[-2]["tool_name"], "calculate")
+        self.assertEqual(messages[-2]["content"], "42")
+        self.assertEqual(messages[-1]["role"], "assistant")
 
     def test_rejects_non_dictionary_tool_arguments(self):
         messages = [{"role": "user", "content": "Calculate something"}]
@@ -103,7 +104,7 @@ class AssistantToolLoopTests(unittest.TestCase):
             )
 
         self.assertEqual(
-            messages[-1]["content"],
+            messages[-2]["content"],
             "Error: tool arguments must be an object.",
         )
 
