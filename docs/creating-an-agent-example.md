@@ -22,7 +22,7 @@ Keep the original template unchanged so future contributors have a clean startin
 
 The template has three important parts:
 
-- **Tool function:** `count_words()` performs one small task.
+- **Tool functions:** `count_words()` counts words and `count_characters()` counts characters.
 - **Tool registry:** `TOOLS` lists the functions the agent is allowed to select.
 - **Agent function:** `run_agent()` reads a command, finds the matching registered tool, and returns its result.
 
@@ -32,16 +32,23 @@ Try the template from the repository root:
 python examples/templates/agent_template.py
 ```
 
-Enter:
+Enter either command:
 
 ```text
 count_words: AI agents can use tools
+count_characters: hello
 ```
 
-The example should return:
+The first example should return:
 
 ```text
 count_words result: 5
+```
+
+The second should return:
+
+```text
+count_characters result: 5
 ```
 
 Type `exit` to close the program.
@@ -52,6 +59,7 @@ Create a small function that accepts text and returns a result. For example, thi
 
 ```python
 def count_characters(text: str) -> str:
+    """Return the number of characters in the supplied text."""
     return str(len(text))
 ```
 
@@ -72,9 +80,10 @@ Use descriptive tool names and keep each tool focused on one task.
 
 Add tests for the normal result and important edge cases. At minimum, check:
 
-- A valid tool command.
+- A valid command for each registered tool.
 - An unknown tool name.
 - Missing or blank input.
+- Empty text passed directly to a tool, where that behavior is supported.
 - Any invalid input your new tool can receive.
 
 OpenAgentHub uses Python's built-in `unittest` framework. Run the complete test suite from the repository root:
