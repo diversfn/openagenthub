@@ -46,6 +46,8 @@ Replace `YOUR-USERNAME` with your GitHub username. Use a branch name that descri
 
 ## Running Tests
 
+For a step-by-step explanation of how to run the test suite and add a test, see the [beginner testing guide](docs/running-tests.md).
+
 From the repository root, run:
 
 ```bash
