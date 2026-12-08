@@ -1,8 +1,12 @@
+import io
 import unittest
+import urllib.error
+from unittest.mock import patch
 
 from examples.research_assistant import (
     parse_page_summaries,
     parse_search_results,
+    request_json,
 )
 
 
@@ -108,6 +112,48 @@ class ResearchAssistantParsingTests(unittest.TestCase):
             with self.subTest(pages=pages):
                 with self.assertRaises(ValueError):
                     parse_page_summaries({"query": {"pages": pages}}, search_results)
+
+
+class ResearchAssistantRequestTests(unittest.TestCase):
+    @patch("examples.research_assistant.urllib.request.urlopen")
+    def test_returns_decoded_json_on_success(self, mock_urlopen):
+        mock_urlopen.return_value = io.BytesIO(b'{"ok": true}')
+
+        result = request_json("https://example.test/data")
+
+        self.assertEqual(result, {"ok": True})
+        mock_urlopen.assert_called_once()
+        self.assertEqual(mock_urlopen.call_args.kwargs["timeout"], 20)
+
+    @patch("examples.research_assistant.urllib.request.urlopen")
+    def test_reports_http_error(self, mock_urlopen):
+        mock_urlopen.side_effect = urllib.error.HTTPError(
+            "https://example.test/data", 503, "Unavailable", None, None
+        )
+
+        with self.assertRaisesRegex(RuntimeError, "HTTP status 503"):
+            request_json("https://example.test/data")
+
+    @patch("examples.research_assistant.urllib.request.urlopen")
+    def test_reports_connection_error(self, mock_urlopen):
+        mock_urlopen.side_effect = urllib.error.URLError("offline")
+
+        with self.assertRaisesRegex(RuntimeError, "Could not connect"):
+            request_json("https://example.test/data")
+
+    @patch("examples.research_assistant.urllib.request.urlopen")
+    def test_reports_timeout(self, mock_urlopen):
+        mock_urlopen.side_effect = TimeoutError
+
+        with self.assertRaisesRegex(RuntimeError, "timed out"):
+            request_json("https://example.test/data")
+
+    @patch("examples.research_assistant.urllib.request.urlopen")
+    def test_reports_invalid_json(self, mock_urlopen):
+        mock_urlopen.return_value = io.BytesIO(b"not valid JSON")
+
+        with self.assertRaisesRegex(RuntimeError, "invalid JSON"):
+            request_json("https://example.test/data")
 
 
 if __name__ == "__main__":
