@@ -14,7 +14,8 @@ The goal is to provide simple explanations, practical Python examples, and guide
 - Explanations of large language models (LLMs)
 - Introduction to retrieval-augmented generation (RAG)
 - Python examples of AI assistants and tool-using agents
-- Guides for running local AI models with Ollama
+- A tool-using agent powered by Claude, a hosted model (no local model needed)
+- Optional guides for running local AI models with Ollama
 - Beginner examples of connecting Python applications to APIs
 - A local AI research assistant that retrieves public information and summarizes it
 
@@ -33,7 +34,13 @@ Run the basic Python example (Python required):
 python examples/simple-agent.py
 ```
 
-To try the local AI examples, install [Ollama](https://ollama.com/download), download the model, and run an example:
+To try the hosted AI agent, set an [Anthropic API key](docs/running-the-claude-agent.md) and run:
+
+```bash
+python examples/claude_agent.py
+```
+
+Optional: to try the local AI examples instead, install [Ollama](https://ollama.com/download), download the model, and run an example:
 
 ```bash
 ollama pull qwen2.5:7b
@@ -60,12 +67,14 @@ Explore the guides:
 - [Python API Integration: First Steps](docs/python-api-integration.md)
 - [Running the Research Assistant](docs/running-the-research-assistant.md)
 - [Running Your First Agent](docs/running-your-first-agent.md)
+- [Running the Claude Tool-Using Agent](docs/running-the-claude-agent.md)
 - [Running the Ollama AI Assistant](docs/running-the-ollama-agent.md)
 - [Running the AI Task Planner](docs/running-the-task-planner.md)
 
 ## Examples
 
 - [Simple Python Agent](examples/simple-agent.py)
+- [Claude-Powered Tool-Using AI Agent](examples/claude_agent.py)
 - [Ollama-Powered Tool-Using AI Agent](examples/ollama_agent.py)
 - [Ollama-Powered Task Planner](examples/task_planner.py)
 - [Python API Integration Example](examples/api_integration.py)
