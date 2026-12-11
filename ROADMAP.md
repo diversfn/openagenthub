@@ -42,6 +42,7 @@ Our goal is to build an accessible, practical educational resource for people in
 - [x] Add a local AI task-planning example and usage guide.
 - [x] Build a read-only research assistant using a public API and a local model.
 - [x] Add automated tests for calculator, task-planner, API response, and research response validation.
+- [x] Package reusable memory and planning helpers as an installable `openagenthub` module.
 
 ## Phase 4: Community Growth
 

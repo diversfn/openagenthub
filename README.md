@@ -42,6 +42,14 @@ python examples/ollama_agent.py
 
 The task planner and research assistant use the same local model. The research assistant also needs an internet connection to access Wikipedia.
 
+To use the memory and planning building blocks in your own code, install the package:
+
+```bash
+pip install .
+```
+
+See [Using the OpenAgentHub Package](docs/using-the-package.md) for examples.
+
 See the [Project Demo](docs/project-demo.md) for a walkthrough of all examples, requirements, and sample output.
 
 ## Documentation
@@ -58,6 +66,7 @@ Explore the guides:
 - [What Is Retrieval-Augmented Generation (RAG)?](docs/what-is-retrieval-augmented-generation.md)
 - [AI Agent vs. Chatbot](docs/ai-agent-vs-chatbot.md)
 - [Python API Integration: First Steps](docs/python-api-integration.md)
+- [Using the OpenAgentHub Package](docs/using-the-package.md)
 - [Running the Research Assistant](docs/running-the-research-assistant.md)
 - [Running Your First Agent](docs/running-your-first-agent.md)
 - [Running the Ollama AI Assistant](docs/running-the-ollama-agent.md)
