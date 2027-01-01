@@ -42,6 +42,7 @@ Our goal is to build an accessible, practical educational resource for people in
 - [x] Add a local AI task-planning example and usage guide.
 - [x] Build a read-only research assistant using a public API and a local model.
 - [x] Add automated tests for calculator, task-planner, API response, and research response validation.
+- [x] Add a tool-using agent example powered by a hosted model (Claude), with offline tests.
 
 ## Phase 4: Community Growth
 
