@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "openagenthub"
+version = "0.1.0"
+description = "Small, dependency-free building blocks for learning how AI agents work."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+authors = [{ name = "OpenAgentHub contributors" }]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Intended Audience :: Education",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.urls]
+Homepage = "https://github.com/diversfn/openagenthub"
+Issues = "https://github.com/diversfn/openagenthub/issues"
+
+[tool.setuptools]
+packages = ["openagenthub"]
