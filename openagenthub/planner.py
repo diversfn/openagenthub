@@ -13,7 +13,7 @@ from dataclasses import dataclass
 PENDING, DONE, FAILED, SKIPPED = "pending", "done", "failed", "skipped"
 
 
-@dataclass
+@dataclass(eq=False)  # Steps are compared by identity: two may have the same text.
 class Step:
     description: str
     status: str = PENDING

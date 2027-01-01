@@ -146,6 +146,14 @@ class PlanTests(unittest.TestCase):
         self.assertEqual(plan.steps[0].status, SKIPPED)
         self.assertEqual(plan.steps[0].error, "offline")
 
+    def test_repeated_replans_keep_the_full_history(self):
+        def execute(step, plan):
+            raise RuntimeError("still down")
+
+        plan = Plan("g", ["retry"])
+        plan.run(execute, replan=lambda p, failed: ["retry"], max_replans=2)
+        self.assertEqual([step.status for step in plan.steps], ["skipped", "skipped", "failed"])
+
     def test_replan_limit(self):
         plan = Plan("Never", ["x"])
 
